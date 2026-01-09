@@ -1,0 +1,11 @@
+/Users/paragagrawal/Desktop/practice/DB/Practice/bin/Debug/Practice.dacpac
+/Users/paragagrawal/Desktop/practice/DB/Practice/obj/Debug/Practice.GeneratedMSBuildEditorConfig.editorconfig
+/Users/paragagrawal/Desktop/practice/DB/Practice/obj/Debug/Model.xml
+/Users/paragagrawal/Desktop/practice/DB/Practice/obj/Debug/refactor.xml
+/Users/paragagrawal/Desktop/practice/DB/Practice/obj/Debug/postdeploy.sql
+/Users/paragagrawal/Desktop/practice/DB/Practice/obj/Debug/predeploy.sql
+/Users/paragagrawal/Desktop/practice/DB/Practice/obj/Debug/Practice.dll
+/Users/paragagrawal/Desktop/practice/DB/Practice/obj/Debug/Practice.pdb
+/Users/paragagrawal/Desktop/practice/DB/Practice/bin/Debug/Practice.deps.json
+/Users/paragagrawal/Desktop/practice/DB/Practice/bin/Debug/Practice.dll
+/Users/paragagrawal/Desktop/practice/DB/Practice/bin/Debug/Practice.pdb

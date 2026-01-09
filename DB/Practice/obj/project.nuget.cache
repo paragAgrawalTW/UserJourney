@@ -1,0 +1,11 @@
+{
+  "version": 2,
+  "dgSpecHash": "UeGV3J5flQE=",
+  "success": true,
+  "projectFilePath": "/Users/paragagrawal/Desktop/practice/DB/Practice/Practice.sqlproj",
+  "expectedPackageFiles": [
+    "/Users/paragagrawal/.nuget/packages/microsoft.netframework.referenceassemblies/1.0.3/microsoft.netframework.referenceassemblies.1.0.3.nupkg.sha512",
+    "/Users/paragagrawal/.nuget/packages/microsoft.netframework.referenceassemblies.net20/1.0.3/microsoft.netframework.referenceassemblies.net20.1.0.3.nupkg.sha512"
+  ],
+  "logs": []
+}
